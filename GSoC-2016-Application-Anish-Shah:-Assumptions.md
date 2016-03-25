@@ -23,8 +23,7 @@ I work on Ubuntu 15.10 and Atom is my primary editor. I like Atom because it has
 
 ## Programming Experience
 
-I started learning to program in 2010 with C and C++. Then, I got introduced to Python in 2012 during my first year of undergrad. Since then I have used Python for my course projects and during my internships. I have interned at three startups based out of Mumbai (India) where I have used Python extensively for building their products. I interned at Amazon.com (Hyderabad, India) last summer where I used Java. 
-TODO: ref
+I started learning to program in 2010 with C and C++. Then, I got introduced to Python in 2012 during my first year of undergrad. Since then I have used Python for my course projects and during my internships. I have interned at three startups based out of Mumbai (India) where I have used Python extensively for building their products. I interned at Amazon.com (Hyderabad, India) last summer where I used Java. [Link to Resume](http://anishshah.co/Resume.pdf)
 
 ## Python & SymPy
 
@@ -54,8 +53,6 @@ Out[7]: (x - 3)/(x + 2)
 ## Contribution to SymPy
 
 I started contributing to SymPy in January 2016 and here is the list of all the merged and unmerged pull requests in chronological order:
-
-TODO: Summary of PR
 
 * **(Merged)** `apply inverse() in simplify` [#10491](https://github.com/sympy/sympy/pull/10491)
 * **(Merged)** `add zeta function to Sum` [#10524](https://github.com/sympy/sympy/pull/10524)
@@ -140,6 +137,8 @@ improve refine
 documentations
 
 ## Notes
+
+* My exams get over on 29th April, after which our vacation starts.
 
 * I have no other plans for summer and I can contribute full-time for 40+ hours per week.
 
