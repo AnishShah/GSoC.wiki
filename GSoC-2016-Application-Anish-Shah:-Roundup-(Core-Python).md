@@ -6,8 +6,6 @@ The following proposal is for **Core Python** sub organisation. I wish to work o
 
 * **Name**: Anish Shah
 * **Email**: shah.anish07@gmail.com
-* **University**: [VJTI, Mumbai, India](http://vjti.ac.in)
-* **Degree**: Bachelor of Technology, Information Technology
 * **IRC**: anishshah
 * **Python Issue Tracker**: anish.shah
 * **GitHub**: [AnishShah](http://github.com/anishshah)
@@ -36,6 +34,8 @@ On 1st January 2016, Brett Cannon decided to migrate from Mercurial on hg.python
 Github allows us to use Continuous Integration and test coverage bots in Pull Requests. Now, the core developers can review the patch and also check the output bots. They can merge the pull request if the patch is correct. This automates most of the work which the core developers currently do manually.
 
 ### Execution
+
+Ref [4], [5]
 
 #### 1. Git/Github integration
 
@@ -112,11 +112,23 @@ Make changes to [local_replace](https://hg.python.org/tracker/python-dev/file/ti
 
 # Other commitments
 
-TODO
+* My exams get over on 29th April, after which our vacation starts. 
+
+* I have no other plans for summer and I can contribute full-time for 40+ hours per week.
+
+* I'm in the final semester of my college which ends on 15th May. I have no other commitments till October 2016. So, I would work on my projects even after GSoC period.
 
 # Extra information
 
-TODO
+* Resume: [Link](http://anishshah.co/Resume.pdf)
+
+* University Info:
+   * Name: [VJTI, Mumbai, India](http://vjti.ac.in)
+   * Degree: Bachelor of Technology, Information Technology
+   * Graduation Date: May, 2016
+
+* Other contact info:
+   * Twitter: @ImAnishShah
 
 # References
 
