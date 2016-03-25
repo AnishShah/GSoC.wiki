@@ -37,6 +37,71 @@ Github allows us to use Continuous Integration and test coverage bots in Pull Re
 
 ### Execution
 
+#### 1. Git/Github integration
+
+**Converting patches to pull requests**: 
+
+When an external contributor submits a patch, it should trigger an asynchronous call. This asynchronous call should commit the patch, push to Github and open a pull request. Here is my rough implementation using Git CLI and Github API.
+
+1. Once a patch is submitted, create a new branch for the same.
+   ```
+   $ git checkout -b <branch-name>
+   ```
+
+2. Apply the patch file on the new branch. If this command fails due to erroneous file, then it should post a comment on the issue tracker about the erroneous patch file.
+   ```
+   $ git apply <patch-file>
+   ```
+
+3. Commit the patch. We can use the `--author` option to change the author credentials to the contributor who submitted the patch. Note: `--author` only changes the author of the commit and not the committer.
+   ```
+   $ git commit -m "<commit-message"> --author="<contributor details>"
+   ```
+
+4. Push the new local branch to remote repository.
+   ```
+   $ git push <remote-url> <branch-name>
+   ```
+5. Use Github API to create a new pull request[2]. Sample HTTP Post request:
+
+   ```
+   POST https://api.github.com/repos/python/cpython/pulls
+   Authorization: <Oauth>
+   Content-Type: application/json
+   {
+       "title": "issue <number>: <description>",
+       "body": "Fixes issue <number>",
+       "head": "<branch-name>",
+       "base": "default",
+   }
+   ```
+
+Note: We can also use [hub by Github](https://github.com/github/hub) to create a pull request from the local clone.
+
+**Pull Request List**:
+
+After creating a pull request, the Github API Response contains data about the new pull requests like PR number, state, URL, etc. We can use the response data to display pull request list on the issue tracker. If a PR is merged/closed, then the status can be updated using a bot.
+
+**Github bots**:
+
+1. **Maintain a linear history for commit**: Currently,Github's workflow does not support a linear history. It adds a "merge commit" when a pull request is merged. Therefore, a bot should be used to fast-forward and rebase the pull request and commit against a list of branches like (2.7, 3.5, default).
+
+   ```
+   $ git checkout <branch-name>
+   $ git rebase default
+   $ git checkout default
+   $ git merge <branch-name>
+   ```
+
+2. **Conditional auto-closing of issues when PR is merged**: The bot should close the issue on bugs.python.org once a PR is merged on Github. We need to use Roundup to update the status of the issue.
+
+3. **CLA enforcement bot**: Brett Cannon has developed a CLA enforcement bot. We need to integrate it into the repository. The bot should also add a label "CLA: yes/no" to each pull request.
+
+4. **CI and test coverage bots**: During the community bonding period, we can decide which CI (Travis/Codeship) and test Coverage bots (Codecov/coveralls) we need to use. Then, I can integrate it during the GSoC period.
+
+
+
+
 ### Timeline
 
 # Other commitments
@@ -50,3 +115,7 @@ TODO
 # References
 
 1. [[core-workflow] We will be moving to GitHub](https://mail.python.org/pipermail/core-workflow/2016-January/000345.html)
+
+2. [Github API: Create a pull request](https://developer.github.com/v3/pulls/#create-a-pull-request)
+
+3. [brettcannon/knights-who-say-ni](https://github.com/brettcannon/knights-who-say-ni)
