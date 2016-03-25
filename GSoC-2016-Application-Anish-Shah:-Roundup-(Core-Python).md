@@ -53,7 +53,8 @@ When an external contributor submits a patch, it should trigger an asynchronous 
    $ git apply <patch-file>
    ```
 
-3. Commit the patch. We can use the `--author` option to change the author credentials to the contributor who submitted the patch. Note: `--author` only changes the author of the commit and not the committer.
+3. Commit the patch. We can use the `--author` option to change the author credentials to the contributor who submitted the patch. 
+
    ```
    $ git commit -m "<commit-message"> --author="<contributor details>"
    ```
@@ -76,7 +77,7 @@ When an external contributor submits a patch, it should trigger an asynchronous 
    }
    ```
 
-Note: We can also use [hub by Github](https://github.com/github/hub) to create a pull request from the local clone.
+Note: We can also use hub by Github (Ref [6]) to create a pull request from the local clone.
 
 **Pull Request List**:
 
@@ -84,7 +85,7 @@ After creating a pull request, the Github API Response contains data about the n
 
 **Github bots**:
 
-1. **Maintain a linear history for commit**: Currently,Github's workflow does not support a linear history. It adds a "merge commit" when a pull request is merged. Therefore, a bot should be used to fast-forward and rebase the pull request and commit against a list of branches like (2.7, 3.5, default).
+1. **Maintain a linear history for commit**: Currently, Github's workflow does not support a linear history. It adds a "merge commit" when a pull request is merged. Therefore, a bot should be used to fast-forward and rebase the pull request and commit against a list of branches like (2.7, 3.5, default).
 
    ```
    $ git checkout <branch-name>
@@ -101,11 +102,13 @@ After creating a pull request, the Github API Response contains data about the n
 
 **Auto-generated Links**:
 
-Make changes to [local_replace](https://hg.python.org/tracker/python-dev/file/tip/extensions/local_replace.py) to:
+Make changes in [local_replace](https://hg.python.org/tracker/python-dev/file/tip/extensions/local_replace.py) to:
 
 1. update cs ids links to point to https://hg.python.org/lookup
 2. update path links to point to GitHub
 3. add links to pull requests on GitHub when "PR num" or "pull request num" are used in messages
+
+This is a simple change. We just need to add or update certain regex in the file and also the URL.
 
 **Patch related improvements**:
 
@@ -124,12 +127,13 @@ Make changes to [local_replace](https://hg.python.org/tracker/python-dev/file/ti
 
 3. Determine if the patch contains trailing whitespace or PEP 8 violations: After applying the patch, we can check for PEP8 violations on the list of files detected by the above patch parser.
 
+A bot can also be made to auto-comment on the issue tracker or Github pull request with PEP8 violations. Also, a label can be added to Pull requests once we determine the files changed.
 
 ### Timeline
 
 **Community Bonding**
 
-During the community bonding period, I will get familiar with the tracker codebase. Also, I would like to use this period to make some decisions regarding which bot should we use for CI and tests coverage.
+During the community bonding period, I will get familiar with the tracker codebase. Also, I would like to use this period to make some decisions regarding which bot should we use for CI and tests coverage. And, whether we should use hub (Ref [6]) for creating pull requests from local branch.
 
 **Week 1, 2, 3, 4**
 
@@ -181,3 +185,5 @@ Catch up time
 4. [PEP 0512](https://www.python.org/dev/peps/pep-0512/#notifying-issues-of-pull-request-comments)
 
 5. [Tracker Development Planning](https://wiki.python.org/moin/TrackerDevelopmentPlanning)
+
+6. [hub by Github](https://github.com/github/hub)
