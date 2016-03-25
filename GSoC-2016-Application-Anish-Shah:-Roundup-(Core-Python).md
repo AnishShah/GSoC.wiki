@@ -37,7 +37,7 @@ Github allows us to use Continuous Integration and test coverage bots in Pull Re
 
 Ref [4], [5]
 
-#### 1. Git/Github integration
+#### Git/Github integration
 
 **Converting patches to pull requests**: 
 
@@ -106,6 +106,23 @@ Make changes to [local_replace](https://hg.python.org/tracker/python-dev/file/ti
 1. update cs ids links to point to https://hg.python.org/lookup
 2. update path links to point to GitHub
 3. add links to pull requests on GitHub when "PR num" or "pull request num" are used in messages
+
+**Patch related improvements**:
+
+1. Determine what files are affected by the patch:
+   We can parse the patch file to determine which modules are affected. Symbols like `---` and `+++` are used in front of the filenames that are changed. We can use these symbols to get a list of files that are changed.
+
+   ```
+   diff -r 39a709f1ca3a Doc/faq/extending.rst
+   --- a/Doc/faq/extending.rst	Sat Dec 05 00:27:11 2015 -0800
+   +++ b/Doc/faq/extending.rst	Tue Dec 15 00:55:33 2015 +0530
+   @@ -247,20 +247,6 @@
+   ```
+
+2. Determine if the patch contains tests, docs, Misc/NEWS entry, Misc/ACKS, What's New:
+  Same as above, we can use the parser to determine whether the patch contains tests, docs, Misc/NEWS entry, etc.
+
+3. Determine if the patch contains trailing whitespace or PEP 8 violations: After applying the patch, we can check for PEP8 violations on the list of files detected by the above patch parser.
 
 
 ### Timeline
