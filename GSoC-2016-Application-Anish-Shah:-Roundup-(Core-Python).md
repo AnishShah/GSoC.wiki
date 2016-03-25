@@ -99,7 +99,13 @@ After creating a pull request, the Github API Response contains data about the n
 
 4. **CI and test coverage bots**: During the community bonding period, we can decide which CI (Travis/Codeship) and test Coverage bots (Codecov/coveralls) we need to use. Then, I can integrate it during the GSoC period.
 
+**Auto-generated Links**:
 
+Make changes to [local_replace](https://hg.python.org/tracker/python-dev/file/tip/extensions/local_replace.py) to:
+
+1. update cs ids links to point to https://hg.python.org/lookup
+2. update path links to point to GitHub
+3. add links to pull requests on GitHub when "PR num" or "pull request num" are used in messages
 
 
 ### Timeline
@@ -119,3 +125,7 @@ TODO
 2. [Github API: Create a pull request](https://developer.github.com/v3/pulls/#create-a-pull-request)
 
 3. [brettcannon/knights-who-say-ni](https://github.com/brettcannon/knights-who-say-ni)
+
+4. [PEP 0512](https://www.python.org/dev/peps/pep-0512/#notifying-issues-of-pull-request-comments)
+
+5. [Tracker Development Planning](https://wiki.python.org/moin/TrackerDevelopmentPlanning)
