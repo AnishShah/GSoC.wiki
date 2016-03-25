@@ -98,6 +98,7 @@ TODO
 3. New assumptions
    - functions
    - matrices
+   - inequality
 
 4. Improve refine
 
