@@ -31,7 +31,11 @@ I am Anish Shah, a fourth-year undergraduate student at VJTI, Mumbai, India. I a
 
 # Project Info
 
-TODO
+## Core Python: Roundup
+
+The current Python's development process is very complicated for core developers. When an external contributor uploads a patch for a certain issue, the core developer needs to download the patch and then apply the patch and run the tests manually to make sure it works properly. Also, the core developers review the code on the forked version of Rietveld code review tool which is not being maintained. Once the patch is correct, the changes are committed manually. This is a manual and burdensome process for core developers.
+
+On 1st January 2016, Brett Cannon decided to migrate from Mercurial on hg.python.org  to Git on GitHub.[1]
 
 # Other commitments
 
@@ -40,3 +44,7 @@ TODO
 # Extra information
 
 TODO
+
+# References
+
+1. [[core-workflow] We will be moving to GitHub](https://mail.python.org/pipermail/core-workflow/2016-January/000345.html)
