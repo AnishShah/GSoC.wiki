@@ -4,8 +4,6 @@ The following proposal is for **Core Python** sub organisation. I wish to work o
 
 # Student Info
 
-## Basic Information
-
 * **Name**: Anish Shah
 * **Email**: shah.anish07@gmail.com
 * **University**: [VJTI, Mumbai, India](http://vjti.ac.in)
@@ -16,10 +14,6 @@ The following proposal is for **Core Python** sub organisation. I wish to work o
 * **Blog**: http://anishshah.co
 * **Timezone**: IST (UTC +5:30)
 * **Mobile Number**: +91-9821735835
-
-## Personal Background
-
-I am Anish Shah, a fourth-year undergraduate student at VJTI, Mumbai, India. I am pursuing a degree in Information Technology (B.Tech.). I have taken courses like Software Engineering, Database Management Systems, Data Structures and Algorithm, Operating System which will be helpful while contributing to Roundup project.
 
 # Contribution to Core Python
 
@@ -33,12 +27,17 @@ I am Anish Shah, a fourth-year undergraduate student at VJTI, Mumbai, India. I a
 
 ## Core Python: Roundup
 
+### Overview
+
 The current Python's development process is very complicated for core developers. When an external contributor uploads a patch for a certain issue, the core developer needs to download the patch and then apply the patch and run the tests manually to make sure it works properly. Also, the core developers review the code on the forked version of Rietveld code review tool which is not being maintained. Once the patch is correct, the changes are committed manually. This is a manual and burdensome process for core developers.
 
 On 1st January 2016, Brett Cannon decided to migrate from Mercurial on hg.python.org to Git on GitHub.[1]
 
-Using Github's Pull request, the core developers can review the patch and also check the output of continuous integration (CI) and test coverage bots.
+Github allows us to use Continuous Integration and test coverage bots in Pull Requests. Now, the core developers can review the patch and also check the output bots. They can merge the pull request if the patch is correct. This automates most of the work which the core developers currently do manually.
 
+### Execution
+
+### Timeline
 
 # Other commitments
 
