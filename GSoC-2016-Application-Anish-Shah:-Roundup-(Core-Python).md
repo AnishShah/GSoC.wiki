@@ -35,7 +35,10 @@ I am Anish Shah, a fourth-year undergraduate student at VJTI, Mumbai, India. I a
 
 The current Python's development process is very complicated for core developers. When an external contributor uploads a patch for a certain issue, the core developer needs to download the patch and then apply the patch and run the tests manually to make sure it works properly. Also, the core developers review the code on the forked version of Rietveld code review tool which is not being maintained. Once the patch is correct, the changes are committed manually. This is a manual and burdensome process for core developers.
 
-On 1st January 2016, Brett Cannon decided to migrate from Mercurial on hg.python.org  to Git on GitHub.[1]
+On 1st January 2016, Brett Cannon decided to migrate from Mercurial on hg.python.org to Git on GitHub.[1]
+
+Using Github's Pull request, the core developers can review the patch and also check the output of continuous integration (CI) and test coverage bots.
+
 
 # Other commitments
 
