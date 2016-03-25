@@ -29,7 +29,7 @@ The following proposal is for **Core Python** sub organisation. I wish to work o
 
 The current Python's development process is very complicated for core developers. When an external contributor uploads a patch for a certain issue, the core developer needs to download the patch and then apply the patch and run the tests manually to make sure it works properly. Also, the core developers review the code on the forked version of Rietveld code review tool which is not being maintained. Once the patch is correct, the changes are committed manually. This is a manual and burdensome process for core developers.
 
-On 1st January 2016, Brett Cannon decided to migrate from Mercurial on hg.python.org to Git on GitHub.[1]
+On 1st January 2016, Brett Cannon decided to migrate from Mercurial on hg.python.org to Git on GitHub. (Ref [1])
 
 Github allows us to use Continuous Integration and test coverage bots in Pull Requests. Now, the core developers can review the patch and also check the output bots. They can merge the pull request if the patch is correct. This automates most of the work which the core developers currently do manually.
 
@@ -95,7 +95,7 @@ After creating a pull request, the Github API Response contains data about the n
 
 2. **Conditional auto-closing of issues when PR is merged**: The bot should close the issue on bugs.python.org once a PR is merged on Github. We need to use Roundup to update the status of the issue.
 
-3. **CLA enforcement bot**: Brett Cannon has developed a CLA enforcement bot. We need to integrate it into the repository. The bot should also add a label "CLA: yes/no" to each pull request.
+3. **CLA enforcement bot**: Brett Cannon has developed a CLA enforcement bot (Ref [3]). We need to integrate it into the repository. The bot should also add a label "CLA: yes/no" to each pull request.
 
 4. **CI and test coverage bots**: During the community bonding period, we can decide which CI (Travis/Codeship) and test Coverage bots (Codecov/coveralls) we need to use. Then, I can integrate it during the GSoC period.
 
@@ -126,6 +126,29 @@ Make changes to [local_replace](https://hg.python.org/tracker/python-dev/file/ti
 
 
 ### Timeline
+
+**Community Bonding**
+
+During the community bonding period, I will get familiar with the tracker codebase. Also, I would like to use this period to make some decisions regarding which bot should we use for CI and tests coverage.
+
+**Week 1, 2, 3, 4**
+
+In this period, I'll mainly focus on converting the patches to pull requests. Towards the end of this period, I will be creating the pull request list on the issue tracker.
+
+**Week 5, 6, 7**
+
+I will work on Github bots during this period. In the start, I will work on bots for maintaining the linear history and conditional auto-closing of the issue. Towards the end, I will work on integrating CLA enforcement bot and CI/Test Coverage bots. 
+
+**Week 8, 9, 10**
+
+I'll work on auto-generated links (improvements in `local_replace.py`) and patch-related improvements mentioned above.
+
+**Week 11, 12**
+
+Catch up time
+* I'll use this period towards merging unmerged work
+* I'll make changes in docs as mentioned in PEP 0512.
+
 
 # Other commitments
 
