@@ -28,3 +28,15 @@ I am Anish Shah, a fourth-year undergraduate student at VJTI, Mumbai, India. I a
 * **(Merged)** `The Py_InitModule functions no longer exist, but remain in the docs` [(Issue 12484)](http://bugs.python.org/issue12484)
 * **(Unmerged)** `unittest assertEqual difference output foiled by newlines` [(Issue 24780)](http://bugs.python.org/issue24780)
 * **(Closed)** `test_regrtest fails because 'sys' is not imported.` [(Issue 25346)](http://bugs.python.org/issue25346)
+
+# Project Info
+
+TODO
+
+# Other commitments
+
+TODO
+
+# Extra information
+
+TODO
