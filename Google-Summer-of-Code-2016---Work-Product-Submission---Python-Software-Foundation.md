@@ -1,6 +1,7 @@
 # Work Product Submission
 
-3 ways of submitting a pull request
+3 ways of submitting a pull request -
+
 1. manual
 2. webhook
 3. auto conversion patch to PR
