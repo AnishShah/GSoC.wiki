@@ -1,5 +1,14 @@
 # Work Product Submission
 
+## Old way to contribute
+
+The current development process is very complicated for core developers. When an external contributor uploads a patch for a certain issue, the core developer needs to download the patch and then apply the patch and run the tests manually to make sure it works properly. Also, the core developers review the code on the forked version of Rietveld code review tool which is not being maintained. Once the patch is correct, the changes are committed manually. This is a manual and burdensome process for core developers.
+
+## New way to contribute
+
+The main aim of my project was to automate and simplify the development process for contributors and core developers by integrating GitHub. 
+
+***
 3 ways of submitting a pull request -
 
 1. manual
