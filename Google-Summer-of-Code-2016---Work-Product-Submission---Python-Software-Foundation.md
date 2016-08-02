@@ -17,10 +17,14 @@ There will be two ways of linking a GitHub Pull Request to an issue on http://bu
 
 1. **Manually submit a link to GitHub PR on b.p.o**: Paste the link to the new pull request in the newly-added field "Github PR" on issue page. 
 
-![Manual](https://github.com/AnishShah/GSoC/blob/master/manual.png)
+      ![Manual](https://github.com/AnishShah/GSoC/blob/master/manual.png)
 
-2. webhook
-3. auto conversion patch to PR
+2. **Automatically link GitHub PR using keywords**: If keywords like "fixes" followed by issue number is used in PR title/body, then it is automatically linked to that issue on b.p.o.
+
+     ![pr](https://github.com/AnishShah/GSoC/blob/master/pr.png)
+     ![New way](https://github.com/AnishShah/GSoC/blob/master/new.png)    
+ 
+3. **Auto conversion of patch file to GitHub Pull Request**: Submit a patch file like same old way and it will be converted to a GitHub PR automatically.
 
 
 
