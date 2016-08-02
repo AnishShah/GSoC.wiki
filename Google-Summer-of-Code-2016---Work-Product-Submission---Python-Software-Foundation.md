@@ -15,7 +15,10 @@ The main aim of my project was to automate and simplify the development process 
 ***
 3 ways of submitting a pull request -
 
-1. manual
+1. Manual
+
+![Manual](https://github.com/AnishShah/GSoC/blob/master/manual.png)
+
 2. webhook
 3. auto conversion patch to PR
 
