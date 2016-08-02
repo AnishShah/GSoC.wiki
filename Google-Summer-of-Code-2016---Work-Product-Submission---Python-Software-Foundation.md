@@ -6,7 +6,7 @@ The current development process is very complicated for core developers. When an
 
 ## New way to contribute
 
-The main aim of my project was to automate and simplify the development process for contributors and core developers by integrating GitHub. 
+The main aim of my project was to automate and simplify the development process for contributors and core developers by integrating GitHub. Using GitHub Pull Requests, unit tests and coverage can be run automatically using bots like Travis, Codecov, etc. If the PR is good, then it can be merged by just clicking a button.
 
 ***
 3 ways of submitting a pull request -
