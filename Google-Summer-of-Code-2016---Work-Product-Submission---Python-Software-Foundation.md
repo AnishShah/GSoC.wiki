@@ -15,3 +15,7 @@
 4. PR status on issue's page - http://psf.upfronthosting.co.za/roundup/meta/issue590
 5. PR comments on bpo - http://psf.upfronthosting.co.za/roundup/meta/issue592
 6. Convert patches to PR - http://psf.upfronthosting.co.za/roundup/meta/issue600
+
+***
+
+Order of patch
