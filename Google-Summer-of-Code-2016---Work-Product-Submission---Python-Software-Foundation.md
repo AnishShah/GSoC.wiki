@@ -13,9 +13,9 @@ The main aim of my project was to automate and simplify the development process 
 ![New way](https://github.com/AnishShah/GSoC/blob/master/new.png)
 
 ***
-3 ways of submitting a pull request -
+There will be two ways of linking a GitHub Pull Request to an issue on http://bugs.python.org/
 
-1. Manual
+1. **Manually submit a link to GitHub PR on b.p.o**: Paste the link to the new pull request in the newly-added field "Github PR" on issue page. 
 
 ![Manual](https://github.com/AnishShah/GSoC/blob/master/manual.png)
 
