@@ -19,7 +19,7 @@ There will be two ways of linking a GitHub Pull Request to an issue on http://bu
 
       ![Manual](https://github.com/AnishShah/GSoC/blob/master/manual.png)
 
-2. **Automatically link GitHub PR using keywords**: If keywords like "fixes" followed by issue number is used in PR title/body, then it is automatically linked to that issue on b.p.o.
+2. **Automatically link GitHub PR using keywords**: If keywords like "fixes" followed by issue number is used in PR title/body, then it is automatically linked to that issue on b.p.o. For example, "fixes bpo123" will link PR to issue 123 on http://bugs.python.org 
 
      ![pr](https://github.com/AnishShah/GSoC/blob/master/pr.png)
      ![New way](https://github.com/AnishShah/GSoC/blob/master/new.png)    
