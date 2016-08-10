@@ -29,12 +29,44 @@ There will be two ways of linking a GitHub Pull Request to an issue on http://bu
 
 
 ***
-1. Add a GitHub PR field on issue's page - http://psf.upfronthosting.co.za/roundup/meta/issue586
-2. Link GitHub PR in issue comments - http://psf.upfronthosting.co.za/roundup/meta/issue587
-3. GitHub webhooks - http://psf.upfronthosting.co.za/roundup/meta/issue589
-4. PR status on issue's page - http://psf.upfronthosting.co.za/roundup/meta/issue590
-5. PR comments on bpo - http://psf.upfronthosting.co.za/roundup/meta/issue592
-6. Convert patches to PR - http://psf.upfronthosting.co.za/roundup/meta/issue600
+I have created six patches for this project. Below are the detailed description and links to the patches 
+
+1. **Add a GitHub PR field on issue's page** ([link](http://psf.upfronthosting.co.za/roundup/meta/issue586))
+
+   **Status**: Complete
+
+   **Description**: 
+
+2. **Link GitHub PR in issue comments** ([link](http://psf.upfronthosting.co.za/roundup/meta/issue587))
+
+   **Status**: Complete
+
+   **Description**:
+
+3. **GitHub webhooks** ([link](http://psf.upfronthosting.co.za/roundup/meta/issue589))
+
+   **Status**: Complete
+
+   **Description**:
+
+4. **PR status on issue's page** ([link](http://psf.upfronthosting.co.za/roundup/meta/issue590))
+
+   **Status**: Complete
+
+   **Description**:
+
+5. **PR comments on b.p.o** - ([link](http://psf.upfronthosting.co.za/roundup/meta/issue592))
+
+
+   **Status**: In Progress
+
+   **Description**:
+
+6. **Convert patches to PR** - ([link](http://psf.upfronthosting.co.za/roundup/meta/issue600))
+
+   **Status**: In Progress
+
+   **Description**:
 
 ***
 
