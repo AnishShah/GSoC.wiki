@@ -26,6 +26,10 @@ This process is manual, burdensome and requires a lot of time and attention from
 
 I have contributed to two main repositories for this project - [roundup](https://hg.python.org/tracker/roundup/) and [python-dev](https://hg.python.org/tracker/python-dev/)
 
+**python-dev** - This project has all the front-end (HTML, CSS, JS) files, database schema file and logics to validate data coming from the front-end. For front-end, we are using a templating language called Template Attribute Language (TAL) to generate dynamic HTML pages.
+
+**roundup** - This project basically starts a server which accepts HTTP requests and sends a response. It also renders HTML files from "python-dev" and starts the database connection.
+
 ***
 There will be three ways of linking a GitHub Pull Request to an issue on http://bugs.python.org/
 
