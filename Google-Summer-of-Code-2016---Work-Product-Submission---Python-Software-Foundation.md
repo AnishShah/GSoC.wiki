@@ -24,7 +24,7 @@ This process is manual, burdensome and requires a lot of time and attention from
 ![New way](https://github.com/AnishShah/GSoC/blob/master/new.png)
 
 ***
-There will be two ways of linking a GitHub Pull Request to an issue on http://bugs.python.org/
+There will be three ways of linking a GitHub Pull Request to an issue on http://bugs.python.org/
 
 1. **Manually submit a link to GitHub PR on b.p.o**: Paste the link to the new pull request in the newly-added field "Github PR" on issue page.
 
