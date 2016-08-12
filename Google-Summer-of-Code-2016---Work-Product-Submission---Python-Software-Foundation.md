@@ -19,7 +19,7 @@ This process is manual, burdensome and requires a lot of time and attention from
 
 ## New way to contribute
 
-[PEP 512](https://www.python.org/dev/peps/pep-0512/) outlines the process of migrating CPython source code from [mercurial](https://hg.python.org/cpython) to Git. With this new process, Python core development team is hoping to improve the patch submission process significantly. The main aim of my project was to introduce more automation around the integration between [roundup](https://hg.python.org/tracker/roundup/) and GitHub. GitHub will be used only for hosting the source code and submitting patches, although patches submitted through roundup will still be accepted.
+[PEP 512](https://www.python.org/dev/peps/pep-0512/) outlines the process of migrating CPython source code from [mercurial](https://hg.python.org/cpython) to Git. With this new process, Python core development team is hoping to improve the patch submission process significantly. The main aim of my project was to introduce more automation around the integration between [roundup](https://hg.python.org/tracker/roundup/) and GitHub. GitHub will be used only for hosting the source code and submitting patches, although patches submitted through roundup will still be accepted. However, Rietveld will no longer be used to review the submitted patches. The patches will be automatically convert to a GitHub PR where the core contributors will review the patch. More about it below.
 
 ![New way](https://github.com/AnishShah/GSoC/blob/master/new.png)
 
