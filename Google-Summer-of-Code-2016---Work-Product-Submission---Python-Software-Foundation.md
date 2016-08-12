@@ -2,13 +2,24 @@
 
 ## Old way to contribute
 
-The current development process is very complicated for core developers. When an external contributor uploads a patch for a certain issue, the core developer needs to download the patch and then apply the patch and run the tests manually to make sure it works properly. Also, the core developers review the code on the forked version of Rietveld code review tool which is not being maintained. Once the patch is correct, the changes are committed manually. This is a manual and burdensome process for core developers.
+The current development process is very complicated for core developers. When an external contributor uploads a patch for a certain issue, the core developer needs to go through several steps in order to apply the patch, these are:
+
+1. download the patch from [bugs.python.org](http://bugs.python.org).
+2. apply the patch locally.
+3. run the tests manually to make sure it works properly.
+4. push the change to the central repository. 
+
+Prior to that lengthy submission process, code review is done on the forked version of [Rietveld](https://github.com/rietveld-codereview/rietveld) which is not being maintained anymore. Only when the patch is correct, the changes are 
+committed as described before. 
+
+This process is manual, burdensome and requires a lot of time and attention from the core developers.
+
 
 ![Old way](https://github.com/AnishShah/GSoC/blob/master/old.png)
 
 ## New way to contribute
 
-The main aim of my project was to automate and simplify the development process for contributors and core developers by integrating GitHub. Using GitHub Pull Requests, unit tests and coverage can be run automatically using bots like Travis, Codecov, etc. If the PR is good, then it can be merged by just clicking a button.
+[PEP 512](https://www.python.org/dev/peps/pep-0512/) outlines the process of migrating CPython source code from [mercurial](https://hg.python.org/cpython) to Git. With this new process, Python core development team is hoping to improve the patch submission process significantly. The main aim of my project was to introduce more automation around the integration between [roundup](https://hg.python.org/tracker/roundup/) and GitHub. GitHub will be used only for hosting the source code and submitting patches, although patches submitted through roundup will still be accepted.
 
 ![New way](https://github.com/AnishShah/GSoC/blob/master/new.png)
 
