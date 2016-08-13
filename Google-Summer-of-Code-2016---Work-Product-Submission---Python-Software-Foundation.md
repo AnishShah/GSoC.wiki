@@ -77,7 +77,7 @@ I have created six patches for this project. Below are the detailed description 
 
    **Status**: Complete
 
-   **Description**: Next, we discussed about [the second way](2. Automatically link GitHub PR using keywords) of submitting the pull request.
+   **Description**: Next, we discussed [the second way](#2-automatically-link-github-pr-using-keywords) of submitting the pull request. For this, we have used GitHub webhooks. So, I would suggest you to first read the documentation of [GitHub webhooks](https://developer.github.com/webhooks/) if you are not familiar with it. Whenever an event (for eg. open a new PR) occurs on GitHub, it sends an HTTP POST request to a configured URL.
 
 4. **PR status on issue's page** ([issue590](http://psf.upfronthosting.co.za/roundup/meta/issue590))
 
