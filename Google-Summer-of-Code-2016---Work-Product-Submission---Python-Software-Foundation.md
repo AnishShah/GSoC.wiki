@@ -33,19 +33,19 @@ I have contributed to two main repositories for this project - [roundup](https:/
 ***
 There will be three ways of linking a GitHub Pull Request to an issue on http://bugs.python.org/
 
-### 1.  Manually submit a link to GitHub PR on b.p.o** 
+#### 1.  Manually submit a link to GitHub PR on b.p.o
 
 Paste the link to the new pull request in the newly-added field "Github PR" on issue page.
 ![Manual](https://github.com/AnishShah/GSoC/blob/master/manual.png)
 
-### 2. Automatically link GitHub PR using keywords
+#### 2. Automatically link GitHub PR using keywords
 
 If keywords like "fixes" followed by issue number is used in PR title/body, then it is automatically linked to that issue on b.p.o. For example, "fixes bpo123" will link PR to issue 123 on http://bugs.python.org
 
 ![pr](https://github.com/AnishShah/GSoC/blob/master/pr.png)
 ![New way](https://github.com/AnishShah/GSoC/blob/master/new.png)    
 
-### 3. Auto conversion of patch file to GitHub Pull Request
+#### 3. Auto conversion of patch file to GitHub Pull Request
 
 Submit a patch file like same old way and it will be converted to a GitHub PR automatically.
 
@@ -58,7 +58,10 @@ I have created six patches for this project. Below are the detailed description 
 
    **Status**: Complete
 
-   **Description**: This patch is to add [the first way](#1--manually-submit-a-link-to-github-pr-on-bpo) of submitting the pull request.   
+   **Description**: This patch is to add [the first way](#1--manually-submit-a-link-to-github-pr-on-bpo) of submitting the pull request. As you can see from the screenshot, we need to add a new input box which accepts a GitHub PR link. Therefore, in this patch, I have made changes in three files -
+   1. **issue.index.html**: A new input box to accept input for GitHub URL and a table to show linked PRs.
+   2. **schema.py**: A new table to save the submitted PR URL.
+   3. **pull_request**: Validator to check if it's a correct GitHub PR URL. 
 
 2. **Link GitHub PR in issue comments** ([issue587](http://psf.upfronthosting.co.za/roundup/meta/issue587))
 
