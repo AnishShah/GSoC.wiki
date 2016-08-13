@@ -77,7 +77,7 @@ I have created six patches for this project. Below are the detailed description 
 
    **Status**: Complete
 
-   **Description**: 2nd way to contribute
+   **Description**: Next, we discussed about [the second way](2. Automatically link GitHub PR using keywords) of submitting the pull request.
 
 4. **PR status on issue's page** ([issue590](http://psf.upfronthosting.co.za/roundup/meta/issue590))
 
