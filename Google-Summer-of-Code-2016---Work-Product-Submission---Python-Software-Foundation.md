@@ -99,5 +99,5 @@ I have contributed to two main repositories - [python-dev](https://hg.python.org
 |[issue587](http://psf.upfronthosting.co.za/roundup/meta/issue587)|                                                                 |
 |                                                                 |[issue589](http://psf.upfronthosting.co.za/roundup/meta/issue589)|
 |[issue590](http://psf.upfronthosting.co.za/roundup/meta/issue590)|[issue590](http://psf.upfronthosting.co.za/roundup/meta/issue590)|
-|                                                                 |[issue592](http://psf.upfronthosting.co.za/roundup/meta/issue592)|
+|[issue592](http://psf.upfronthosting.co.za/roundup/meta/issue592)|[issue592](http://psf.upfronthosting.co.za/roundup/meta/issue592)|
 |[issue600](http://psf.upfronthosting.co.za/roundup/meta/issue600)|                                                                 |
