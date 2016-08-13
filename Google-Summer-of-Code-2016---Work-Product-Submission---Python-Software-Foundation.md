@@ -89,7 +89,7 @@ I have created six patches for this project. Below are the detailed description 
 
    **Status**: Complete
 
-   **Description**:
+   **Description**: We would also like to show the state (open, closed or merged) of the pull requests as you can see in the screenshot [above](#2-automatically-link-github-pr-using-keywords). 
 
 5. **PR comments on b.p.o** - ([issue592](http://psf.upfronthosting.co.za/roundup/meta/issue592))
 
