@@ -67,9 +67,11 @@ I have created six patches for this project. Below are the detailed description 
 
    **Status**: Complete
 
-   **Description**:
+   **Description**: Once the contributors start submitting pull requests, we would start referencing these PRs in the comments. So naturally, we would want to automatically link this reference to GitHub URL. To understand clearly, look at the screenshot below. The string "PR 123" is automatically linked.
 
     ![github-link](https://github.com/AnishShah/GSoC/blob/master/github-link.png)
+    
+    For this feature, I need to apply the regex to the comment string. If I find a match, then I need to enter the anchor tag  pointing to the GitHub URL. These changes are included in **extensions/local_replace.py** in **python-dev** repo.
 
 3. **GitHub webhooks** ([issue589](http://psf.upfronthosting.co.za/roundup/meta/issue589))
 
