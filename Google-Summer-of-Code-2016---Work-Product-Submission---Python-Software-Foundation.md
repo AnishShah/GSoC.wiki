@@ -89,7 +89,7 @@ I have created six patches for this project. Below are the detailed description 
 
    **Status**: Complete
 
-   **Description**: We would also like to show the state (open, closed or merged) of the pull requests as you can see in the screenshot [above](#2-automatically-link-github-pr-using-keywords). 
+   **Description**: We would also like to show the state (open, closed or merged) of the pull requests as you can see in the screenshot [above](#2-automatically-link-github-pr-using-keywords). If you read the documentation of [pull request event](https://developer.github.com/v3/activity/events/types/#pullrequestevent), then you will come to know that it sends information about the state of pull request too. Therefore, in extension to the previous patch, I need to add one more method **handle_state** which gets this information from payload and updates the database. 
 
 5. **PR comments on b.p.o** - ([issue592](http://psf.upfronthosting.co.za/roundup/meta/issue592))
 
