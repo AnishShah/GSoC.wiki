@@ -98,6 +98,10 @@ I have created six patches for this project. Below are the detailed description 
    **Status**: In Progress
 
    **Description**: The idea behind this patch is to notify people on the nosy list about the work on GitHub PR. Some people might be subscribed to an issue on b.p.o, but not to the pull request. Therefore, we would like to post few of GitHub comments on b.p.o. so that everyone can know what is happening. But not all comments, as that would create a lot of duplicate emails for people who are subscribed to both. So finally, it was decided to post GitHub comments (along with who posted it and the link to PR) on b.p.o, only if there was no other activity for last **N** minutes. You can check the email thread [here](https://mail.python.org/pipermail/core-workflow/2016-July/000644.html).
+    
+    There are two types of comments for pull request -
+    1. Diff/review comments - [pull_request_review_comment](https://developer.github.com/v3/activity/events/types/#pullrequestreviewcommentevent)
+    2. issue comments - [issue_comment event](https://developer.github.com/v3/activity/events/types/#issuecommentevent)
 
 6. **Convert patches to PR** - ([issue600](http://psf.upfronthosting.co.za/roundup/meta/issue600))
 
