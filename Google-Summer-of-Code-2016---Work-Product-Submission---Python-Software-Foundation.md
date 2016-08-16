@@ -103,7 +103,7 @@ I have created six patches for this project. Below are the detailed description 
     1. Diff/review comments - [pull_request_review_comment](https://developer.github.com/v3/activity/events/types/#pullrequestreviewcommentevent)
     2. issue comments - [issue_comment event](https://developer.github.com/v3/activity/events/types/#issuecommentevent)
 
-    Once you get a request for any of the above two events, you need to first check if the pull request is linked to any b.p.o issue. If it is linked, then we need to retrieve the comment from payload and insert it into the database.
+    Once you get a request for any of the above two events, you need to first check if the pull request is linked to any b.p.o issue. If it is linked, then we need to retrieve the comment from payload and insert it into the database. This patch is an extension to above two patches ([issue589](http://psf.upfronthosting.co.za/roundup/meta/issue589) and [issue590](http://psf.upfronthosting.co.za/roundup/meta/issue590))
 
 6. **Convert patches to PR** - ([issue600](http://psf.upfronthosting.co.za/roundup/meta/issue600))
 
