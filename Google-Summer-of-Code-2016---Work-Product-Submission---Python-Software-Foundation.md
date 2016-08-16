@@ -109,7 +109,7 @@ I have created six patches for this project. Below are the detailed description 
 
    **Status**: In Progress
 
-   **Description**: 3rd way to contribute
+   **Description**: This patch addressed the [last and final way](#3-auto-conversion-of-patch-file-to-github-pull-request) to contribute.
 
 ***
 
