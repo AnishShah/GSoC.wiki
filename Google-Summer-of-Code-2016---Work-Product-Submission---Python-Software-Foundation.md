@@ -95,7 +95,7 @@ I have created six patches for this project. Below are the detailed description 
 
 5. **PR comments on b.p.o** - ([issue592](http://psf.upfronthosting.co.za/roundup/meta/issue592))
 
-   **Status**: In Progress
+   **Status**: Almost complete
 
    **Description**: The idea behind this patch is to notify people on the nosy list about the work on GitHub PR. Some people might be subscribed to an issue on b.p.o, but not to the pull request. Therefore, we would like to post few of GitHub comments on b.p.o. so that everyone can know what is happening. But not all comments, as that would create a lot of duplicate emails for people who are subscribed to both. So finally, it was decided to post GitHub comments (along with who posted it and the link to PR) on b.p.o, only if there was no other activity for last **N** minutes. You can check the email thread [here](https://mail.python.org/pipermail/core-workflow/2016-July/000644.html).
     
@@ -109,7 +109,15 @@ I have created six patches for this project. Below are the detailed description 
 
    **Status**: In Progress
 
-   **Description**: This patch addressed the [last and final way](#3-auto-conversion-of-patch-file-to-github-pull-request) to contribute.
+   **Description**: This patch addressed the [last and final way](#3-auto-conversion-of-patch-file-to-github-pull-request) to contribute. Before going ahead, you need to make sure that you have installed git on your server and you have an Authorization Token setup to use GitHub API. 
+
+   Once the contributor uploads the patch, you need to follow a Git workflow. The steps are:
+   1. Get the python version which is affected by the issue and check out a new branch from that.
+   2. Apply the patch on the new branch.
+   3. Add, commit and push the new branch to GitHub.
+   4. Delete the branch.
+
+   After the repository is pushed to GitHub, use GitHub API to create a new pull request against the python version (which is affected by the issue)
 
 ***
 
