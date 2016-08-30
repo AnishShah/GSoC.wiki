@@ -107,7 +107,7 @@ I have created six patches for this project. Below are the detailed description 
 
 6. **Convert patches to PR** - ([issue600](http://psf.upfronthosting.co.za/roundup/meta/issue600))
 
-   **Status**: In Progress
+   **Status**: Complete
 
    **Description**: This patch addressed the [last and final way](#3-auto-conversion-of-patch-file-to-github-pull-request) to contribute. Before going ahead, you need to make sure that you have installed git on your server and you have an Authorization Token setup to use GitHub API. 
 
