@@ -11,7 +11,6 @@ The following proposal is for **Core Python** sub organisation. I wish to work o
 * **GitHub**: [AnishShah](http://github.com/anishshah)
 * **Blog**: http://anishshah.co
 * **Timezone**: IST (UTC +5:30)
-* **Mobile Number**: +91-9821735835
 
 # Contribution to Core Python
 
